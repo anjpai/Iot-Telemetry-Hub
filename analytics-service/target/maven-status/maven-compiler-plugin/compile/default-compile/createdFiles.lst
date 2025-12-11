@@ -1,0 +1,8 @@
+com\example\analyticsservice\model\TelemetryStats.class
+com\example\analyticsservice\service\AnalyticsService.class
+com\example\analyticsservice\AnalyticsServiceApplication.class
+com\example\analyticsservice\repo\TelemetryRepository.class
+com\example\analyticsservice\service\StatsScheduler.class
+com\example\analyticsservice\controller\AnalyticsController.class
+com\example\analyticsservice\model\Telemetry.class
+com\example\analyticsservice\repo\TelemetryStatsRepository.class

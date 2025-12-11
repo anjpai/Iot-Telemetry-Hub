@@ -1,0 +1,4 @@
+com\example\deviceservice\model\Device.class
+com\example\deviceservice\controller\DeviceController.class
+com\example\deviceservice\repository\DeviceRepository.class
+com\example\deviceservice\DeviceServiceApplication.class

@@ -1,0 +1,13 @@
+/* src/App.css */
+body {
+  background: #f5f7fb;
+}
+.table td, .table th {
+  vertical-align: middle;
+}
+.card {
+  border-radius: 0.6rem;
+}
+.shadow-sm {
+  box-shadow: 0 2px 8px rgba(18, 30, 49, 0.04);
+}

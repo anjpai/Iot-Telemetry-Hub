@@ -1,0 +1,15 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: device-service
+  data:
+    mongodb:
+      uri: mongodb+srv://iot_admin:MyIoTPass123!@campusrecruitment.yhnkc2u.mongodb.net/iot_devices_db?retryWrites=true&w=majority
+      database: iot_devices_db
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/

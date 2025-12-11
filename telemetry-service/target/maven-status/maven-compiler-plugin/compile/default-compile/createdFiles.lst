@@ -1,0 +1,4 @@
+com\example\telemetryservice\repo\TelemetryRepository.class
+com\example\telemetryservice\model\Telemetry.class
+com\example\telemetryservice\TelemetryServiceApplication.class
+com\example\telemetryservice\controller\TelemetryController.class
